@@ -1,8 +1,9 @@
 
 <div id="mapcontent" style="width:100%;height:100%">11</div>
 <script>
-window.handle = function () {
 alert(1);
+window.handle = function () {
+
 	var myCenter = new google.maps.LatLng(39.9, 116.3);
 	var mapProp = {
 	  	center: myCenter,
